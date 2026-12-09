@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Wohnungen · München</title>
+  <style>
+    :root {
+      --bg: #f5f5f0;
+      --surface: #ffffff;
+      --surface-soft: #f0f0ea;
+      --text: #141715;
+      --muted: #646b66;
+      --accent: #0f5c43;
+      --accent-soft: #e6f2ed;
+      --border: rgba(20, 23, 21, 0.08);
+      --radius: 18px;
+      --shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1210;
+        --surface: #181c19;
+        --surface-soft: #222723;
+        --text: #f3f5f3;
+        --muted: #98a29b;
+        --accent: #2ec28b;
+        --accent-soft: rgba(46, 194, 139, 0.14);
+        --border: rgba(255, 255, 255, 0.08);
+        --shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      padding-bottom: calc(92px + env(safe-area-inset-bottom));
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: calc(12px + env(safe-area-inset-top)) 16px 12px;
+      background: color-mix(in srgb, var(--bg) 86%, transparent);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .icon-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      height: 36px;
+      min-width: 36px;
+      padding: 0 12px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      cursor: pointer;
+    }
+
+    .topbar-title {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .topbar-sub {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Carousel */
+    .carousel-wrap {
+      position: relative;
+      background: #000;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 52vh;
+      overflow: hidden;
+    }
+
+    .carousel-track {
+      display: flex;
+      width: 100%;
+      height: 100%;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+
+    .carousel-track::-webkit-scrollbar {
+      display: none;
+    }
+
+    .carousel-slide {
+      flex: 0 0 100%;
+      width: 100%;
+      height: 100%;
+      scroll-snap-align: center;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #111;
+    }
+
+    .carousel-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .carousel-counter {
+      position: absolute;
+      right: 12px;
+      bottom: 12px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.62);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    .carousel-dots {
+      position: absolute;
+      left: 50%;
+      bottom: 14px;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 5px;
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.35);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      max-width: 60%;
+      overflow: hidden;
+    }
+
+    .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.45);
+      transition: transform 0.18s ease, background 0.18s ease;
+    }
+
+    .dot.active {
+      background: #fff;
+      transform: scale(1.25);
+    }
+
+    .no-photo {
+      color: #9aa0a6;
+      font-size: 14px;
+    }
+
+    /* Detail Content */
+    .container {
+      padding: 16px;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .badge.muted {
+      background: var(--surface-soft);
+      color: var(--muted);
+    }
+
+    h1.listing-title {
+      margin: 0 0 16px;
+      font-size: 20px;
+      line-height: 1.28;
+      letter-spacing: -0.02em;
+      font-weight: 700;
+    }
+
+    /* 4 KPI Cards Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .kpi-card.full {
+      grid-column: 1 / -1;
+    }
+
+    .kpi-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .kpi-value {
+      font-size: 20px;
+      font-weight: 750;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    .kpi-card.location .kpi-value {
+      font-size: 16px;
+      line-height: 1.3;
+    }
+
+    .kpi-sub {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Details card */
+    .section-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      box-shadow: var(--shadow);
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin: 0 0 10px;
+    }
+
+    .detail-list {
+      display: grid;
+      gap: 8px;
+    }
+
+    .detail-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .detail-row:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .detail-row span:first-child {
+      color: var(--muted);
+    }
+
+    .detail-row span:last-child {
+      font-weight: 600;
+      text-align: right;
+    }
+
+    /* Sticky Bottom CTA */
+    .sticky-cta {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 40;
+      padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+      background: color-mix(in srgb, var(--bg) 90%, transparent);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-top: 1px solid var(--border);
+    }
+
+    .cta-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 15px 18px;
+      border-radius: 16px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 16px;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 6px 20px color-mix(in srgb, var(--accent) 30%, transparent);
+    }
+
+    /* Feed List */
+    .feed-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .feed-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+
+    .feed-img-wrap {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      background: var(--surface-soft);
+      overflow: hidden;
+    }
+
+    .feed-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .feed-photo-badge {
+      position: absolute;
+      right: 10px;
+      bottom: 10px;
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.62);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    .feed-body {
+      padding: 14px;
+    }
+
+    .feed-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+
+    .chip {
+      padding: 5px 9px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      background: var(--surface-soft);
+    }
+
+    .chip.price {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .feed-title {
+      font-size: 15px;
+      font-weight: 650;
+      line-height: 1.3;
+      margin: 0 0 6px;
+    }
+
+    .feed-loc {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .loading, .empty {
+      text-align: center;
+      padding: 64px 24px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="backBtn" class="icon-btn" style="display:none;" onclick="showFeed()">← Alle</button>
+      <div>
+        <div id="topTitle" class="topbar-title">🏠 Wohnungen</div>
+        <div id="topSub" class="topbar-sub">München · Balkon · ≤ 1.250 €</div>
+      </div>
+    </div>
+    <button class="icon-btn" onclick="loadData(true)">↻</button>
+  </header>
+
+  <main id="app">
+    <div class="loading">Lade Wohnungen…</div>
+  </main>
+
+  <div id="stickyCta" class="sticky-cta" style="display:none;"></div>
+
+  <script>
+    const RAW_DATA_URL = 'https://raw.githubusercontent.com/heiseltoken/homii-app/main/data/listings.json';
+    const FALLBACK_DATA_URL = './data/listings.json';
+
+    let state = {
+      updatedAt: null,
+      listings: [],
+      selectedId: new URLSearchParams(window.location.search).get('id') || null,
+    };
+
+    function esc(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    async function loadData(force = false) {
+      const qs = `?t=${Date.now()}`;
+      try {
+        let res = await fetch(RAW_DATA_URL + qs, { cache: 'no-store' });
+        if (!res.ok) res = await fetch(FALLBACK_DATA_URL + qs, { cache: 'no-store' });
+        const data = await res.json();
+        state.updatedAt = data.updatedAt || null;
+        state.listings = Array.isArray(data.listings) ? data.listings : [];
+        render();
+      } catch (err) {
+        document.getElementById('app').innerHTML = `<div class="empty">Konnte Wohnungen nicht laden.<br><small>${esc(err.message)}</small></div>`;
+      }
+    }
+
+    function openListing(id) {
+      state.selectedId = id;
+      const url = new URL(window.location.href);
+      url.searchParams.set('id', id);
+      window.history.pushState({ id }, '', url.toString());
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      render();
+    }
+
+    function showFeed() {
+      state.selectedId = null;
+      const url = new URL(window.location.href);
+      url.searchParams.delete('id');
+      window.history.pushState({}, '', url.toString());
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      render();
+    }
+
+    window.addEventListener('popstate', () => {
+      state.selectedId = new URLSearchParams(window.location.search).get('id') || null;
+      render();
+    });
+
+    function render() {
+      const app = document.getElementById('app');
+      const backBtn = document.getElementById('backBtn');
+      const topTitle = document.getElementById('topTitle');
+      const topSub = document.getElementById('topSub');
+      const stickyCta = document.getElementById('stickyCta');
+
+      if (state.selectedId) {
+        const item = state.listings.find((l) => String(l.externalId) === String(state.selectedId));
+        if (item) {
+          backBtn.style.display = 'inline-flex';
+          topTitle.textContent = item.warmRent ? `${item.warmRent} warm` : item.coldRent || 'Exposé';
+          topSub.textContent = `${item.roomsText || '-'} Zi. · ${item.livingSpaceText || '-'}`;
+          renderDetail(item, app, stickyCta);
+          return;
+        }
+      }
+
+      backBtn.style.display = 'none';
+      stickyCta.style.display = 'none';
+      topTitle.textContent = `🏠 Wohnungen (${state.listings.length})`;
+      topSub.textContent = state.updatedAt
+        ? `Stand: ${new Date(state.updatedAt).toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' })} Uhr`
+        : 'München · Balkon · ≤ 1.250 €';
+      renderFeed(app);
+    }
+
+    function renderDetail(item, app, stickyCta) {
+      const images = Array.isArray(item.images) && item.images.length > 0
+        ? item.images
+        : item.imageUrl
+          ? [item.imageUrl]
+          : [];
+
+      const slidesHtml = images.length > 0
+        ? images.map((src, idx) => `
+            <div class="carousel-slide">
+              <img src="${esc(src)}" alt="Foto ${idx + 1}" loading="${idx < 2 ? 'eager' : 'lazy'}" />
+            </div>
+          `).join('')
+        : `<div class="carousel-slide"><div class="no-photo">Keine Fotos im Exposé</div></div>`;
+
+      const dotsHtml = images.length > 1
+        ? `<div class="carousel-dots" id="carouselDots">${images.slice(0, 12).map((_, idx) => `<span class="dot ${idx === 0 ? 'active' : ''}"></span>`).join('')}</div>`
+        : '';
+
+      const counterHtml = images.length > 0
+        ? `<div class="carousel-counter" id="carouselCounter">1 / ${images.length}</div>`
+        : '';
+
+      const extras = Array.isArray(item.extraDetails) ? item.extraDetails : [];
+      const extrasHtml = extras.length > 0
+        ? `
+          <div class="section-card">
+            <h2 class="section-title">Weitere Details</h2>
+            <div class="detail-list">
+              ${extras.map((d) => `<div class="detail-row"><span>${esc(d.label)}</span><span>${esc(d.value)}</span></div>`).join('')}
+            </div>
+          </div>
+        `
+        : '';
+
+      app.innerHTML = `
+        <div class="carousel-wrap">
+          <div class="carousel-track" id="carouselTrack">
+            ${slidesHtml}
+          </div>
+          ${dotsHtml}
+          ${counterHtml}
+        </div>
+
+        <div class="container">
+          <div class="badge-row">
+            ${item.watchName ? `<span class="badge">🏠 ${esc(item.watchName)}</span>` : ''}
+            ${item.publishedText ? `<span class="badge muted">🕒 ${esc(item.publishedText)}</span>` : ''}
+            ${images.length > 0 ? `<span class="badge muted">📷 ${images.length} Fotos</span>` : ''}
+          </div>
+
+          <h1 class="listing-title">${esc(item.title)}</h1>
+
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <div class="kpi-label">💶 Warmmiete</div>
+              <div class="kpi-value">${esc(item.warmRent || item.coldRent || '-')}</div>
+              <div class="kpi-sub">${item.warmRent && item.coldRent ? `Kalt: ${esc(item.coldRent)}` : 'Gesamtmiete'}</div>
+            </div>
+
+            <div class="kpi-card">
+              <div class="kpi-label">🚪 Zimmer</div>
+              <div class="kpi-value">${esc(item.roomsText || '-')} Zi.</div>
+              <div class="kpi-sub">${item.apartmentType ? esc(item.apartmentType) : 'Wohnung'}</div>
+            </div>
+
+            <div class="kpi-card">
+              <div class="kpi-label">📐 Fläche</div>
+              <div class="kpi-value">${esc(item.livingSpaceText || '-')}</div>
+              <div class="kpi-sub">${item.pricePerSqm ? esc(item.pricePerSqm) : 'Wohnfläche'}</div>
+            </div>
+
+            <div class="kpi-card location">
+              <div class="kpi-label">📍 Lage</div>
+              <div class="kpi-value">${esc(item.address || '-')}</div>
+              <div class="kpi-sub">München</div>
+            </div>
+          </div>
+
+          ${extrasHtml}
+        </div>
+      `;
+
+      stickyCta.style.display = 'block';
+      stickyCta.innerHTML = `
+        <a class="cta-btn" href="${esc(item.listingUrl)}" target="_blank" rel="noopener noreferrer">
+          Auf ImmoScout24 öffnen ↗
+        </a>
+      `;
+
+      const track = document.getElementById('carouselTrack');
+      const counter = document.getElementById('carouselCounter');
+      const dots = document.getElementById('carouselDots');
+      if (track && images.length > 1) {
+        let ticking = false;
+        track.addEventListener('scroll', () => {
+          if (ticking) return;
+          ticking = true;
+          requestAnimationFrame(() => {
+            const idx = Math.round(track.scrollLeft / track.clientWidth);
+            const clamped = Math.max(0, Math.min(images.length - 1, idx));
+            if (counter) counter.textContent = `${clamped + 1} / ${images.length}`;
+            if (dots) {
+              const allDots = dots.querySelectorAll('.dot');
+              allDots.forEach((d, i) => d.classList.toggle('active', i === Math.min(clamped, allDots.length - 1)));
+            }
+            ticking = false;
+          });
+        }, { passive: true });
+      }
+    }
+
+    function renderFeed(app) {
+      if (state.listings.length === 0) {
+        app.innerHTML = `<div class="empty">Noch keine Wohnungen geladen.</div>`;
+        return;
+      }
+
+      app.innerHTML = `
+        <div class="container">
+          <div class="feed-list">
+            ${state.listings.map((item) => {
+              const img = (item.images && item.images[0]) || item.imageUrl;
+              const photoCount = item.images ? item.images.length : (img ? 1 : 0);
+              const price = item.warmRent ? `${item.warmRent} warm` : (item.coldRent || '-');
+              return `
+                <a class="feed-card" href="?id=${encodeURIComponent(item.externalId)}" onclick="event.preventDefault(); openListing('${esc(item.externalId)}')">
+                  <div class="feed-img-wrap">
+                    ${img ? `<img src="${esc(img)}" alt="${esc(item.title)}" loading="lazy" />` : `<div class="loading">Kein Foto</div>`}
+                    ${photoCount > 0 ? `<div class="feed-photo-badge">📷 ${photoCount}</div>` : ''}
+                  </div>
+                  <div class="feed-body">
+                    <div class="feed-chips">
+                      <span class="chip price">${esc(price)}</span>
+                      <span class="chip">${esc(item.roomsText || '-')} Zi.</span>
+                      <span class="chip">${esc(item.livingSpaceText || '-')}</span>
+                    </div>
+                    <div class="feed-title">${esc(item.title)}</div>
+                    <div class="feed-loc">📍 ${esc(item.address || '-')}${item.publishedText ? ` · ${esc(item.publishedText)}` : ''}</div>
+                  </div>
+                </a>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    loadData();
+  </script>
+</body>
+</html>
