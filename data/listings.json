@@ -1,6 +1,63 @@
 {
-  "updatedAt": "2026-12-09T21:00:34.769Z",
+  "updatedAt": "2026-12-09T21:02:43.256Z",
   "listings": [
+    {
+      "externalId": "hv-wsb-bayern-b682c53726",
+      "watchName": "WSB Bayern (Wohnungs- und Siedlungsbau Bayern)",
+      "title": "Modernisierte 2-Zimmer-Wohnung mit Balkon im Hasenbergl",
+      "warmRent": "1.160 €",
+      "coldRent": "964 €",
+      "warmRentEur": 1160,
+      "coldRentEur": 964.46,
+      "rooms": 2,
+      "sizeSqm": 48.01,
+      "postcode": "80933",
+      "district": "Hasenbergl",
+      "livingSpaceText": "48,01 m²",
+      "roomsText": "2",
+      "apartmentType": "Etagenwohnung",
+      "pricePerSqm": "20,09 €/m²",
+      "address": "80933 München, Hasenbergl",
+      "listingUrl": "https://wsb-bayern.de/mietangebote/wohnung-etagenwohnung-in-muenchen-mieten-226369/",
+      "publishedText": "Neu gefunden",
+      "images": [
+        "https://wsb-bayern.de/wp-content/uploads/immomakler/attachments/9a885699e45bbc819afffed3175a551d/69737667-affc-4ee5-9785-e1be36fddf96-og.jpg",
+        "https://wsb-bayern.de/wp-content/uploads/immomakler/attachments/9a885699e45bbc819afffed3175a551d/69737667-affc-4ee5-9785-e1be36fddf96-1200x900.webp",
+        "https://wsb-bayern.de/wp-content/uploads/immomakler/attachments/9a885699e45bbc819afffed3175a551d/c85ce27e-49f1-4672-a8f6-c0a9d7e940fb-1200x900.webp",
+        "https://wsb-bayern.de/wp-content/uploads/immomakler/attachments/9a885699e45bbc819afffed3175a551d/62adcdab-b9b3-446c-9d20-3f0f004655bd-1200x900.webp",
+        "https://wsb-bayern.de/wp-content/uploads/immomakler/attachments/9a885699e45bbc819afffed3175a551d/6afc3400-fd69-4ced-b78b-72bf13acc26b-1200x900.webp",
+        "https://wsb-bayern.de/wp-content/uploads/immomakler/attachments/9a885699e45bbc819afffed3175a551d/69737667-affc-4ee5-9785-e1be36fddf96-200x150.webp",
+        "https://wsb-bayern.de/wp-content/uploads/immomakler/attachments/9a885699e45bbc819afffed3175a551d/c85ce27e-49f1-4672-a8f6-c0a9d7e940fb-200x150.webp",
+        "https://wsb-bayern.de/wp-content/uploads/immomakler/attachments/9a885699e45bbc819afffed3175a551d/62adcdab-b9b3-446c-9d20-3f0f004655bd-200x150.webp",
+        "https://wsb-bayern.de/wp-content/uploads/immomakler/attachments/9a885699e45bbc819afffed3175a551d/6afc3400-fd69-4ced-b78b-72bf13acc26b-200x150.webp",
+        "https://wsb-bayern.de/wp-content/uploads/immomakler/attachments/f57d21003fc76dfa9128ec13a1a5034f/558f6d1e-dfe0-4131-9740-ca12fbbb89fa-400x300.webp",
+        "https://wsb-bayern.de/wp-content/uploads/immomakler/attachments/f2cda059c72f371b92d1ee611bd61c7b/21f42eb4-b2a6-4ad7-8db7-4bf725f6d8f8-400x300.webp",
+        "https://wsb-bayern.de/wp-content/uploads/immomakler/attachments/628c4a582072d1357f773cec50aed53a/e65cd65e-8bc0-4db8-b6fb-b9dad357102d-400x300.webp"
+      ],
+      "imageUrl": "https://wsb-bayern.de/wp-content/uploads/immomakler/attachments/9a885699e45bbc819afffed3175a551d/69737667-affc-4ee5-9785-e1be36fddf96-og.jpg",
+      "extraDetails": [
+        {
+          "label": "Anbieter",
+          "value": "WSB Bayern (Wohnungs- und Siedlungsbau Bayern)"
+        },
+        {
+          "label": "Nebenkosten",
+          "value": "196 €"
+        },
+        {
+          "label": "Etage",
+          "value": "2. Obergeschoss"
+        },
+        {
+          "label": "Bezugsfrei ab",
+          "value": "07.12.2026"
+        },
+        {
+          "label": "Balkon/Loggia",
+          "value": "Ja"
+        }
+      ]
+    },
     {
       "externalId": "172134621",
       "watchName": "München Balkon ≤1250€ ≥40m²",
