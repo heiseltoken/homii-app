@@ -459,7 +459,7 @@
       <button id="backBtn" class="icon-btn" style="display:none;" onclick="showFeed()">← Alle</button>
       <div>
         <div id="topTitle" class="topbar-title">🏠 Wohnungen</div>
-        <div id="topSub" class="topbar-sub">20 Wunsch-PLZ · Balkon · ≤ 1.250 €</div>
+        <div id="topSub" class="topbar-sub">20 Wunsch-PLZ · ≥ 40 m² · ≤ 1.250 €</div>
       </div>
     </div>
     <div style="display:flex;gap:8px;align-items:center;">
@@ -682,7 +682,7 @@
 
     function renderFeed(app) {
       if (state.listings.length === 0) {
-        app.innerHTML = `<div class="empty"><strong>Aktuell 0 Treffer in deinen 20 Wunsch-PLZ</strong><br><br><small>Filter: ≤ 1.250 € warm · ≥ 40 m² · Balkon · keine Tauschwohnung/WG.<br>Sobald eine passende Wohnung online geht, erscheint sie automatisch hier &amp; als Push.</small></div>`;
+        app.innerHTML = `<div class="empty"><strong>Aktuell 0 Treffer in deinen 20 Wunsch-PLZ</strong><br><br><small>Filter: ≤ 1.250 € warm · ≥ 40 m² · keine Tauschwohnung/WG.<br>Sobald eine passende Wohnung online geht, erscheint sie automatisch hier &amp; als Push.</small></div>`;
         return;
       }
 
