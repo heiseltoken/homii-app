@@ -1,4 +1,54 @@
 {
-  "updatedAt": "2026-12-09T21:09:45.395Z",
-  "listings": []
+  "updatedAt": "2026-12-09T21:15:54.538Z",
+  "listings": [
+    {
+      "externalId": "173418467",
+      "watchName": "München Zentrum ≤1250€ ≥40m²",
+      "title": "Zentrale 2-Zimmer Wohnung",
+      "warmRent": "1.140 €",
+      "coldRent": "1.050 €",
+      "warmRentEur": 1140,
+      "coldRentEur": 1050,
+      "rooms": 2,
+      "sizeSqm": 56,
+      "postcode": "81667",
+      "district": "Haidhausen Süd",
+      "livingSpaceText": "56 m²",
+      "roomsText": "2",
+      "apartmentType": "Etagenwohnung",
+      "pricePerSqm": "18,75 €/m²",
+      "address": "Weißenburger Straße 48, 81667 München, Haidhausen Süd",
+      "listingUrl": "https://www.immobilienscout24.de/expose/173418467",
+      "publishedText": "vor einem Tag",
+      "images": [
+        "https://pictures.immobilienscout24.de/listings/3b7b3295-0189-4e7f-96b6-025f5789d7c4-2143988129.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/66906bd7-5a95-4687-be0a-cd701709168a-2143988130.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/138abed4-674e-41e9-abed-e5f2a6cdf58c-2143988132.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/f70a9cbf-f746-414c-991c-7d8b5a027525-2143988134.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/f2f5a64a-642c-4a3a-8e79-babe5cc6dff0-2143988137.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/0a7df875-feb0-45f0-8240-6fba56e5eeb7-2143988141.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/74d7e74d-2f7f-42d0-898f-c5653474da94-2143988145.jpg/ORIG/resize/1500x1000/format/webp/quality/80"
+      ],
+      "imageUrl": "https://pictures.immobilienscout24.de/listings/3b7b3295-0189-4e7f-96b6-025f5789d7c4-2143988129.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+      "extraDetails": [
+        {
+          "label": "Nebenkosten",
+          "value": "90 €"
+        },
+        {
+          "label": "Kaution",
+          "value": "3150"
+        },
+        {
+          "label": "Etage",
+          "value": "4"
+        },
+        {
+          "label": "Bezugsfrei ab",
+          "value": "01.01.2027"
+        }
+      ],
+      "isTauschwohnung": false
+    }
+  ]
 }
