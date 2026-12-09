@@ -1,49 +1,6 @@
 {
-  "updatedAt": "2026-12-09T17:35:01.398Z",
+  "updatedAt": "2026-12-09T17:35:51.263Z",
   "listings": [
-    {
-      "externalId": "173368559",
-      "title": "München entdecken: 2-Zimmer-Wohnung mit Balkon in Milbertshofen",
-      "priceCents": 95000,
-      "priceRaw": "950 €",
-      "rooms": 2,
-      "size": 50,
-      "address": "helene-mayerring 14, 80809 münchen, Milbertshofen",
-      "city": "Milbertshofen",
-      "imageUrl": null,
-      "listingUrl": "https://www.immobilienscout24.de/expose/173368559",
-      "publishedText": "vor 8 Stunden",
-      "watchName": "München Balkon ≤1250€ ≥40m²",
-      "coldRent": "950 €",
-      "warmRent": "1.200 €",
-      "livingSpaceText": "50 m²",
-      "roomsText": "2",
-      "apartmentType": "Etagenwohnung",
-      "pricePerSqm": "19 €/m²",
-      "images": [],
-      "extraDetails": [
-        {
-          "label": "Nebenkosten",
-          "value": "250 €"
-        },
-        {
-          "label": "Kaution",
-          "value": "2.700,00"
-        },
-        {
-          "label": "Bezugsfrei ab",
-          "value": "1.1.2027"
-        },
-        {
-          "label": "Baujahr",
-          "value": "1970"
-        },
-        {
-          "label": "Zustand",
-          "value": "Gepflegt"
-        }
-      ]
-    },
     {
       "externalId": "173184355",
       "title": "Charmante 2-Zimmer-Dachgeschosswohnung mit Südbalkon  in München Trudering",
@@ -101,6 +58,49 @@
         {
           "label": "Zustand",
           "value": "Neuwertig"
+        }
+      ]
+    },
+    {
+      "externalId": "173368559",
+      "title": "München entdecken: 2-Zimmer-Wohnung mit Balkon in Milbertshofen",
+      "priceCents": 95000,
+      "priceRaw": "950 €",
+      "rooms": 2,
+      "size": 50,
+      "address": "helene-mayerring 14, 80809 münchen, Milbertshofen",
+      "city": "Milbertshofen",
+      "imageUrl": null,
+      "listingUrl": "https://www.immobilienscout24.de/expose/173368559",
+      "publishedText": "vor 8 Stunden",
+      "watchName": "München Balkon ≤1250€ ≥40m²",
+      "coldRent": "950 €",
+      "warmRent": "1.200 €",
+      "livingSpaceText": "50 m²",
+      "roomsText": "2",
+      "apartmentType": "Etagenwohnung",
+      "pricePerSqm": "19 €/m²",
+      "images": [],
+      "extraDetails": [
+        {
+          "label": "Nebenkosten",
+          "value": "250 €"
+        },
+        {
+          "label": "Kaution",
+          "value": "2.700,00"
+        },
+        {
+          "label": "Bezugsfrei ab",
+          "value": "1.1.2027"
+        },
+        {
+          "label": "Baujahr",
+          "value": "1970"
+        },
+        {
+          "label": "Zustand",
+          "value": "Gepflegt"
         }
       ]
     },
