@@ -1,26 +1,25 @@
 {
-  "updatedAt": "2026-12-09T20:03:05.172Z",
+  "updatedAt": "2026-12-09T21:00:34.769Z",
   "listings": [
     {
       "externalId": "172134621",
-      "title": "Ruhige Süd-Oase in Pasing: Helles 1-Zimmer-Appartement mit großem Balkon, Fahrstuhl & TG“",
-      "priceCents": 98000,
-      "priceRaw": "980 €",
-      "rooms": 1,
-      "size": 41,
-      "address": "81241 München, Pasing",
-      "city": "Pasing",
-      "imageUrl": "https://pictures.immobilienscout24.de/listings/1c1b7f2a-7f3f-4480-a1bb-5786598677fd-2119873564.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-      "listingUrl": "https://www.immobilienscout24.de/expose/172134621",
-      "publishedText": "vor 3 Minuten",
-      "isTauschwohnung": false,
       "watchName": "München Balkon ≤1250€ ≥40m²",
-      "coldRent": "980 €",
+      "title": "Ruhige Süd-Oase in Pasing: Helles 1-Zimmer-Appartement mit großem Balkon, Fahrstuhl & TG",
       "warmRent": "1.180 €",
+      "coldRent": "980 €",
+      "warmRentEur": 1180,
+      "coldRentEur": 980,
+      "rooms": 1,
+      "sizeSqm": 41.03,
+      "postcode": "81241",
+      "district": "Pasing",
       "livingSpaceText": "41,03 m²",
       "roomsText": "1",
       "apartmentType": "Etagenwohnung",
       "pricePerSqm": "23,88 €/m²",
+      "address": "81241 München, Pasing",
+      "listingUrl": "https://www.immobilienscout24.de/expose/172134621",
+      "publishedText": "vor einer Stunde",
       "images": [
         "https://pictures.immobilienscout24.de/listings/1c1b7f2a-7f3f-4480-a1bb-5786598677fd-2119873564.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
         "https://pictures.immobilienscout24.de/listings/c495dbe7-c18e-4746-92c1-8a3ea5e6d8f0-2119873572.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
@@ -36,6 +35,7 @@
         "https://pictures.immobilienscout24.de/listings/1c5ec503-d51a-48b8-963b-f5cffdc0eed5-2119873570.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
         "https://pictures.immobilienscout24.de/listings/50e8e3e8-cac9-4700-b933-5eff8ad64da2-2119873568.jpg/ORIG/resize/1500x1000/format/webp/quality/80"
       ],
+      "imageUrl": "https://pictures.immobilienscout24.de/listings/1c1b7f2a-7f3f-4480-a1bb-5786598677fd-2119873564.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
       "extraDetails": [
         {
           "label": "Nebenkosten",
@@ -61,88 +61,30 @@
           "label": "Zustand",
           "value": "Gepflegt"
         }
-      ]
-    },
-    {
-      "externalId": "134122313",
-      "title": "Charmante, helle Gartenwohnung, Südseite, neu renoviert",
-      "priceCents": 88000,
-      "priceRaw": "880 €",
-      "rooms": 1,
-      "size": 43,
-      "address": "Eduard-Schwartz-Straße 15, 80997 München, Untermenzing",
-      "city": "Untermenzing",
-      "imageUrl": "https://pictures.immobilienscout24.de/listings/e1ffc2f7-52fa-4d60-8e35-3a4c91f1d05e-1586279543.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-      "listingUrl": "https://www.immobilienscout24.de/expose/134122313",
-      "publishedText": "vor 9 Tagen",
-      "isTauschwohnung": false,
-      "watchName": "München Balkon ≤1250€ ≥40m²",
-      "coldRent": "880 €",
-      "warmRent": "970 €",
-      "livingSpaceText": "43 m²",
-      "roomsText": "1",
-      "apartmentType": "Sonstige",
-      "pricePerSqm": "20,47 €/m²",
-      "images": [
-        "https://pictures.immobilienscout24.de/listings/e1ffc2f7-52fa-4d60-8e35-3a4c91f1d05e-1586279543.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/0d388761-27fa-4e8d-9adb-f48ca6ad206e-1586279548.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/b9938983-bb47-4795-ac8d-e0d5581dd300-1534823273.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/4331b79b-9490-4d47-b6bc-f0cd8e3e204b-1534823343.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/54d79f9e-39e5-4c4a-9a26-5c22999a5514-1531011329.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/478738df-7f25-4ffc-8331-c81d8e8fe180-1531011333.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/c32d8b56-8ae5-4e76-b094-2a8948f67df3-1586282525.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/e3f7d1a5-9d28-45c0-a55f-32fc6acb1459-1531011361.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/581e245d-4786-44aa-91fa-54d85803f278-1531011396.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/ab8de402-c7e0-484a-a489-432dd2683e37-1531011423.jpg/ORIG/resize/1500x1000/format/webp/quality/80"
       ],
-      "extraDetails": [
-        {
-          "label": "Nebenkosten",
-          "value": "90 €"
-        },
-        {
-          "label": "Kaution",
-          "value": "3"
-        },
-        {
-          "label": "Etage",
-          "value": "0 von 3"
-        },
-        {
-          "label": "Bezugsfrei ab",
-          "value": "1.3.2027"
-        },
-        {
-          "label": "Baujahr",
-          "value": "1997"
-        },
-        {
-          "label": "Zustand",
-          "value": "Modernisiert"
-        }
-      ]
+      "isTauschwohnung": false
     },
     {
       "externalId": "173368559",
-      "title": "München entdecken: 2-Zimmer-Wohnung mit Balkon in Milbertshofen",
-      "priceCents": 95000,
-      "priceRaw": "950 €",
-      "rooms": 2,
-      "size": 50,
-      "address": "helene-mayerring 14, 80809 münchen, Milbertshofen",
-      "city": "Milbertshofen",
-      "imageUrl": null,
-      "listingUrl": "https://www.immobilienscout24.de/expose/173368559",
-      "publishedText": "vor 8 Stunden",
-      "isTauschwohnung": false,
       "watchName": "München Balkon ≤1250€ ≥40m²",
-      "coldRent": "950 €",
+      "title": "München entdecken: 2-Zimmer-Wohnung mit Balkon in Milbertshofen",
       "warmRent": "1.200 €",
+      "coldRent": "950 €",
+      "warmRentEur": 1200,
+      "coldRentEur": 950,
+      "rooms": 2,
+      "sizeSqm": 50,
+      "postcode": "80809",
+      "district": "Milbertshofen",
       "livingSpaceText": "50 m²",
       "roomsText": "2",
       "apartmentType": "Etagenwohnung",
       "pricePerSqm": "19 €/m²",
+      "address": "80809 München, Milbertshofen",
+      "listingUrl": "https://www.immobilienscout24.de/expose/173368559",
+      "publishedText": "vor 12 Stunden",
       "images": [],
+      "imageUrl": null,
       "extraDetails": [
         {
           "label": "Nebenkosten",
@@ -164,28 +106,28 @@
           "label": "Zustand",
           "value": "Gepflegt"
         }
-      ]
+      ],
+      "isTauschwohnung": false
     },
     {
       "externalId": "173184355",
-      "title": "Charmante 2-Zimmer-Dachgeschosswohnung mit Südbalkon  in München Trudering",
-      "priceCents": 100000,
-      "priceRaw": "1.000 €",
-      "rooms": 2,
-      "size": 48,
-      "address": "81829 München, Trudering",
-      "city": "Trudering",
-      "imageUrl": "https://pictures.immobilienscout24.de/listings/6172bdb2-7fe3-4a27-a7dc-c34808716ee9-2143437407.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-      "listingUrl": "https://www.immobilienscout24.de/expose/173184355",
-      "publishedText": "vor 2 Tagen",
-      "isTauschwohnung": false,
       "watchName": "München Balkon ≤1250€ ≥40m²",
-      "coldRent": "1.000 €",
+      "title": "Charmante 2-Zimmer-Dachgeschosswohnung mit Südbalkon in München Trudering",
       "warmRent": "1.150 €",
+      "coldRent": "1.000 €",
+      "warmRentEur": 1150,
+      "coldRentEur": 1000,
+      "rooms": 2,
+      "sizeSqm": 47.5,
+      "postcode": "81829",
+      "district": "Trudering-Riem",
       "livingSpaceText": "47,5 m²",
       "roomsText": "2",
       "apartmentType": "Dachgeschoss",
       "pricePerSqm": "21,05 €/m²",
+      "address": "81829 München, Trudering-Riem",
+      "listingUrl": "https://www.immobilienscout24.de/expose/173184355",
+      "publishedText": "vor 2 Tagen",
       "images": [
         "https://pictures.immobilienscout24.de/listings/6172bdb2-7fe3-4a27-a7dc-c34808716ee9-2143437407.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
         "https://pictures.immobilienscout24.de/listings/97b3ba36-903c-4311-ac52-8f9ad8bad9ba-2139474366.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
@@ -200,6 +142,7 @@
         "https://pictures.immobilienscout24.de/listings/76e1810d-7bf6-4c45-802d-2b47705cbee1-2143437406.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
         "https://pictures.immobilienscout24.de/listings/48ad2ea6-b2af-4ad8-bf79-15ac6506ae61-2139474369.jpg/ORIG/resize/1500x1000/format/webp/quality/80"
       ],
+      "imageUrl": "https://pictures.immobilienscout24.de/listings/6172bdb2-7fe3-4a27-a7dc-c34808716ee9-2143437407.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
       "extraDetails": [
         {
           "label": "Nebenkosten",
@@ -225,28 +168,28 @@
           "label": "Zustand",
           "value": "Neuwertig"
         }
-      ]
+      ],
+      "isTauschwohnung": false
     },
     {
       "externalId": "173373496",
-      "title": "2-Zimmer-Wohnung mit Balkon in München-Bogenhausen",
-      "priceCents": 95000,
-      "priceRaw": "950 €",
-      "rooms": 2,
-      "size": 46,
-      "address": "Freischützstraße 84, 81927 München, Bogenhausen",
-      "city": "Bogenhausen",
-      "imageUrl": "https://pictures.immobilienscout24.de/listings/ea7a3db2-0678-4b51-b2f1-8e3a5831ccd6-2143433356.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-      "listingUrl": "https://www.immobilienscout24.de/expose/173373496",
-      "publishedText": "vor 2 Tagen",
-      "isTauschwohnung": false,
       "watchName": "München Balkon ≤1250€ ≥40m²",
-      "coldRent": "950 €",
+      "title": "2-Zimmer-Wohnung mit Balkon in München-Bogenhausen",
       "warmRent": "1.175 €",
+      "coldRent": "950 €",
+      "warmRentEur": 1175,
+      "coldRentEur": 950,
+      "rooms": 2,
+      "sizeSqm": 46,
+      "postcode": "81927",
+      "district": "Bogenhausen",
       "livingSpaceText": "46 m²",
       "roomsText": "2",
       "apartmentType": "Sonstige",
       "pricePerSqm": "20,65 €/m²",
+      "address": "Freischützstraße 84, 81927 München, Bogenhausen",
+      "listingUrl": "https://www.immobilienscout24.de/expose/173373496",
+      "publishedText": "vor 2 Tagen",
       "images": [
         "https://pictures.immobilienscout24.de/listings/ea7a3db2-0678-4b51-b2f1-8e3a5831ccd6-2143433356.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
         "https://pictures.immobilienscout24.de/listings/d931b805-91f1-4054-b18d-1894ecd2e5a3-2143433359.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
@@ -259,6 +202,7 @@
         "https://pictures.immobilienscout24.de/listings/4fef6528-1e9b-4de7-a211-bf335af88f8e-2143433358.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
         "https://pictures.immobilienscout24.de/listings/86afb8b0-e19f-426a-be91-9130f5776ccb-2144193953.jpg/ORIG/resize/1500x1000/format/webp/quality/80"
       ],
+      "imageUrl": "https://pictures.immobilienscout24.de/listings/ea7a3db2-0678-4b51-b2f1-8e3a5831ccd6-2143433356.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
       "extraDetails": [
         {
           "label": "Nebenkosten",
@@ -276,34 +220,35 @@
           "label": "Baujahr",
           "value": "unbekannt"
         }
-      ]
+      ],
+      "isTauschwohnung": false
     },
     {
       "externalId": "173375826",
-      "title": "Modernisierte 2-Zimmer-Wohnung mit Balkon im Hasenbergl",
-      "priceCents": 96500,
-      "priceRaw": "965 €",
-      "rooms": 2,
-      "size": 48,
-      "address": "Riemerschmidstraße 21, 80933 München, Hasenbergl",
-      "city": "Hasenbergl",
-      "imageUrl": "https://pictures.immobilienscout24.de/listings/1272ae5a-01d2-40c9-9b89-6455a4729975-2143265957.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-      "listingUrl": "https://www.immobilienscout24.de/expose/173375826",
-      "publishedText": "vor 2 Tagen",
-      "isTauschwohnung": false,
       "watchName": "München Balkon ≤1250€ ≥40m²",
-      "coldRent": "964,46 €",
+      "title": "Modernisierte 2-Zimmer-Wohnung mit Balkon im Hasenbergl",
       "warmRent": "1.160 €",
+      "coldRent": "964,46 €",
+      "warmRentEur": 1160,
+      "coldRentEur": 964.46,
+      "rooms": 2,
+      "sizeSqm": 48.01,
+      "postcode": "80933",
+      "district": "Lerchenau-Ost",
       "livingSpaceText": "48,01 m²",
       "roomsText": "2",
       "apartmentType": "Etagenwohnung",
       "pricePerSqm": "20,09 €/m²",
+      "address": "Riemerschmidstraße 21, 80933 München, Lerchenau-Ost",
+      "listingUrl": "https://www.immobilienscout24.de/expose/173375826",
+      "publishedText": "vor 2 Tagen",
       "images": [
         "https://pictures.immobilienscout24.de/listings/1272ae5a-01d2-40c9-9b89-6455a4729975-2143265957.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
         "https://pictures.immobilienscout24.de/listings/3385971a-bbfb-4987-8c2a-48bb6fd04a7a-2143265960.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
         "https://pictures.immobilienscout24.de/listings/a70a6002-77a9-4022-ad9f-b96f9a11cc74-2143265959.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
         "https://pictures.immobilienscout24.de/listings/04bf3d57-5710-4011-a3c7-5a8aa6e3350a-2143265958.jpg/ORIG/resize/1500x1000/format/webp/quality/80"
       ],
+      "imageUrl": "https://pictures.immobilienscout24.de/listings/1272ae5a-01d2-40c9-9b89-6455a4729975-2143265957.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
       "extraDetails": [
         {
           "label": "Nebenkosten",
@@ -329,89 +274,28 @@
           "label": "Zustand",
           "value": "Modernisiert"
         }
-      ]
-    },
-    {
-      "externalId": "173373515",
-      "title": "Neugründung einer 6er WG möbliert in Großhadern München (nahe Klinikum)",
-      "priceCents": 65000,
-      "priceRaw": "650 €",
-      "rooms": 6,
-      "size": 104,
-      "address": "Eichenstraße 13, 81375 München, Hadern",
-      "city": "Hadern",
-      "imageUrl": "https://pictures.immobilienscout24.de/listings/aa3399cf-9375-4d84-a915-e10b07239957-2144473394.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-      "listingUrl": "https://www.immobilienscout24.de/expose/173373515",
-      "publishedText": "vor 2 Tagen",
-      "isTauschwohnung": false,
-      "watchName": "München Balkon ≤1250€ ≥40m²",
-      "coldRent": "650 €",
-      "warmRent": "740 €",
-      "livingSpaceText": "104 m²",
-      "roomsText": "6",
-      "apartmentType": "Etagenwohnung",
-      "pricePerSqm": "6,25 €/m²",
-      "images": [
-        "https://pictures.immobilienscout24.de/listings/aa3399cf-9375-4d84-a915-e10b07239957-2144473394.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/551846f3-4a6f-4a55-8a7c-e1f90050b150-2144473405.png/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/8f343a17-0f03-480f-ace6-f3ea4c7aaa56-2143225982.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/3cbaacd6-c88b-41ec-af5d-973dbcd1d2b6-2144473407.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/f0bbd35c-0e4c-442a-a7ed-cdeac6a40f1c-2144473400.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/f45dffeb-6558-4de1-82c0-36acf402304c-2144473403.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/c5875ff4-ab27-4111-87bb-2108bf49d587-2144473404.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/69b11dd1-fc75-45e9-a18e-81034beb5abb-2144473393.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/92320331-884f-4a5f-8207-cf5e40224b3a-2144473399.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/fe68c5c0-0e11-44af-9d7e-7c8dc44870da-2144473402.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/acdbe029-5a8b-468d-9ebb-88ffbf6c1aa6-2144473398.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/a935fe7d-9950-4d30-9ffe-61e173db076c-2144473401.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/e7416039-17a5-456c-bb7f-a8853fc17ee6-2144473392.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/d702e95d-4e78-48ad-b6c8-0779cd5a0754-2144473397.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/8287243f-a4c1-4518-a347-ce773cdcbf2f-2144473395.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/305eb61f-dfad-439c-b82b-5fb7c36ddae4-2144473391.jpg/ORIG/resize/1500x1000/format/webp/quality/80"
       ],
-      "extraDetails": [
-        {
-          "label": "Nebenkosten",
-          "value": "90 €"
-        },
-        {
-          "label": "Kaution",
-          "value": "1.950,00"
-        },
-        {
-          "label": "Etage",
-          "value": "1 von 1"
-        },
-        {
-          "label": "Bezugsfrei ab",
-          "value": "1.1.2027"
-        },
-        {
-          "label": "Zustand",
-          "value": "Vollständig renoviert"
-        }
-      ]
+      "isTauschwohnung": false
     },
     {
       "externalId": "172649804",
-      "title": "Schöne, geräumige 1-Zimmer Dachterrassenwohnung mit Südwest-Balkon in München, Forstenried",
-      "priceCents": 97500,
-      "priceRaw": "975 €",
-      "rooms": 1,
-      "size": 48,
-      "address": "Possenhofener Str. 9, 81476 München, Forstenried",
-      "city": "Forstenried",
-      "imageUrl": "https://pictures.immobilienscout24.de/listings/494969df-345e-41e6-a113-e4d7b09a541e-2143996153.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-      "listingUrl": "https://www.immobilienscout24.de/expose/172649804",
-      "publishedText": "vor 3 Tagen",
-      "isTauschwohnung": false,
       "watchName": "München Balkon ≤1250€ ≥40m²",
-      "coldRent": "975 €",
+      "title": "Schöne, geräumige 1-Zimmer Dachterrassenwohnung mit Südwest-Balkon in München, Forstenried",
       "warmRent": "1.128 €",
+      "coldRent": "975 €",
+      "warmRentEur": 1128,
+      "coldRentEur": 975,
+      "rooms": 1,
+      "sizeSqm": 48,
+      "postcode": "81476",
+      "district": "Forstenried",
       "livingSpaceText": "48 m²",
       "roomsText": "1",
       "apartmentType": "Etagenwohnung",
       "pricePerSqm": "20,31 €/m²",
+      "address": "Possenhofener Str. 9, 81476 München, Forstenried",
+      "listingUrl": "https://www.immobilienscout24.de/expose/172649804",
+      "publishedText": "vor 3 Tagen",
       "images": [
         "https://pictures.immobilienscout24.de/listings/494969df-345e-41e6-a113-e4d7b09a541e-2143996153.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
         "https://pictures.immobilienscout24.de/listings/74b27abc-0827-45fa-8197-aad6afc68840-2143996148.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
@@ -424,6 +308,7 @@
         "https://pictures.immobilienscout24.de/listings/de02e600-d7da-4b64-9263-adde963bface-2143996149.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
         "https://pictures.immobilienscout24.de/listings/2cf3ae6f-9af8-4c30-985b-5fa09c886b64-2143996150.png/ORIG/resize/1500x1000/format/webp/quality/80"
       ],
+      "imageUrl": "https://pictures.immobilienscout24.de/listings/494969df-345e-41e6-a113-e4d7b09a541e-2143996153.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
       "extraDetails": [
         {
           "label": "Nebenkosten",
@@ -449,28 +334,28 @@
           "label": "Zustand",
           "value": "Gepflegt"
         }
-      ]
+      ],
+      "isTauschwohnung": false
     },
     {
       "externalId": "173337355",
-      "title": "Lebendiger Wohnraum in Hadern: 2,5-Zimmer-Wohnung mit Balkon",
-      "priceCents": 110200,
-      "priceRaw": "1.102 €",
-      "rooms": 2.5,
-      "size": 62,
-      "address": "Gräfelfinger Straße 42, 81375 München, Hadern",
-      "city": "Hadern",
-      "imageUrl": "https://pictures.immobilienscout24.de/listings/00981e73-e896-4743-9a3e-b8e8cc304037-2142430490.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-      "listingUrl": "https://www.immobilienscout24.de/expose/173337355",
-      "publishedText": "vor 4 Tagen",
-      "isTauschwohnung": false,
       "watchName": "München Balkon ≤1250€ ≥40m²",
-      "coldRent": "1.102 €",
+      "title": "Lebendiger Wohnraum in Hadern: 2,5-Zimmer-Wohnung mit Balkon",
       "warmRent": "1.102 €",
+      "coldRent": "1.102 €",
+      "warmRentEur": 1102,
+      "coldRentEur": 1102,
+      "rooms": 2.5,
+      "sizeSqm": 62,
+      "postcode": "81375",
+      "district": "Hadern",
       "livingSpaceText": "62 m²",
       "roomsText": "2,5",
       "apartmentType": "Sonstige",
       "pricePerSqm": "17,77 €/m²",
+      "address": "Gräfelfinger Straße 42, 81375 München, Hadern",
+      "listingUrl": "https://www.immobilienscout24.de/expose/173337355",
+      "publishedText": "vor 4 Tagen",
       "images": [
         "https://pictures.immobilienscout24.de/listings/00981e73-e896-4743-9a3e-b8e8cc304037-2142430490.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
         "https://pictures.immobilienscout24.de/listings/0aecbbf6-04c8-4dc1-ae72-1ccdc0c74d02-2142430491.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
@@ -485,6 +370,7 @@
         "https://pictures.immobilienscout24.de/listings/7103de82-cf1e-4767-8f49-f942c58df8e5-2142430483.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
         "https://pictures.immobilienscout24.de/listings/8a50d766-67d7-42cd-bc57-bdbd904c244e-2142430487.png/ORIG/resize/1500x1000/format/webp/quality/80"
       ],
+      "imageUrl": "https://pictures.immobilienscout24.de/listings/00981e73-e896-4743-9a3e-b8e8cc304037-2142430490.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
       "extraDetails": [
         {
           "label": "Kaution",
@@ -498,31 +384,32 @@
           "label": "Bezugsfrei ab",
           "value": "1.1.2027"
         }
-      ]
+      ],
+      "isTauschwohnung": false
     },
     {
       "externalId": "173307729",
-      "title": "2 Zi.-Wohnung mit Balkon",
-      "priceCents": 66500,
-      "priceRaw": "665 €",
-      "rooms": 2,
-      "size": 47,
-      "address": "Wiesentfelser Str. 23, 81249 München, Aubing",
-      "city": "Aubing",
-      "imageUrl": "https://pictures.immobilienscout24.de/listings/e45d8e89-3e74-451e-91ca-73b0c02c87c6-2141862198.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-      "listingUrl": "https://www.immobilienscout24.de/expose/173307729",
-      "publishedText": "vor 5 Tagen",
-      "isTauschwohnung": false,
       "watchName": "München Balkon ≤1250€ ≥40m²",
-      "coldRent": "665 €",
+      "title": "2 Zi.-Wohnung mit Balkon",
       "warmRent": "836 €",
+      "coldRent": "665 €",
+      "warmRentEur": 836,
+      "coldRentEur": 665,
+      "rooms": 2,
+      "sizeSqm": 47.15,
+      "postcode": "81249",
+      "district": "Aubing-Süd",
       "livingSpaceText": "47,15 m²",
       "roomsText": "2",
       "apartmentType": "Etagenwohnung",
       "pricePerSqm": "14,10 €/m²",
+      "address": "81249 München, Aubing-Süd",
+      "listingUrl": "https://www.immobilienscout24.de/expose/173307729",
+      "publishedText": "vor 5 Tagen",
       "images": [
         "https://pictures.immobilienscout24.de/listings/e45d8e89-3e74-451e-91ca-73b0c02c87c6-2141862198.jpg/ORIG/resize/1500x1000/format/webp/quality/80"
       ],
+      "imageUrl": "https://pictures.immobilienscout24.de/listings/e45d8e89-3e74-451e-91ca-73b0c02c87c6-2141862198.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
       "extraDetails": [
         {
           "label": "Nebenkosten",
@@ -548,31 +435,32 @@
           "label": "Zustand",
           "value": "Vollständig renoviert"
         }
-      ]
+      ],
+      "isTauschwohnung": false
     },
     {
       "externalId": "173306437",
-      "title": "2,5 Zi.-Wohnung mit Balkon",
-      "priceCents": 86000,
-      "priceRaw": "860 €",
-      "rooms": 2.5,
-      "size": 62,
-      "address": "Wiesentfelser Str. 39a, 81249 München, Aubing",
-      "city": "Aubing",
-      "imageUrl": "https://pictures.immobilienscout24.de/listings/7bd6b5c7-5691-424f-8e70-37303d5ab191-2141850926.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-      "listingUrl": "https://www.immobilienscout24.de/expose/173306437",
-      "publishedText": "vor 5 Tagen",
-      "isTauschwohnung": false,
       "watchName": "München Balkon ≤1250€ ≥40m²",
-      "coldRent": "860 €",
+      "title": "2,5 Zi.-Wohnung mit Balkon",
       "warmRent": "1.120 €",
+      "coldRent": "860 €",
+      "warmRentEur": 1120,
+      "coldRentEur": 860,
+      "rooms": 2.5,
+      "sizeSqm": 61.54,
+      "postcode": "81249",
+      "district": "Aubing-Süd",
       "livingSpaceText": "61,54 m²",
       "roomsText": "2,5",
       "apartmentType": "Etagenwohnung",
       "pricePerSqm": "13,97 €/m²",
+      "address": "Wiesentfelser Str. 39a, 81249 München, Aubing-Süd",
+      "listingUrl": "https://www.immobilienscout24.de/expose/173306437",
+      "publishedText": "vor 5 Tagen",
       "images": [
         "https://pictures.immobilienscout24.de/listings/7bd6b5c7-5691-424f-8e70-37303d5ab191-2141850926.jpg/ORIG/resize/1500x1000/format/webp/quality/80"
       ],
+      "imageUrl": "https://pictures.immobilienscout24.de/listings/7bd6b5c7-5691-424f-8e70-37303d5ab191-2141850926.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
       "extraDetails": [
         {
           "label": "Nebenkosten",
@@ -594,28 +482,28 @@
           "label": "Zustand",
           "value": "Gepflegt"
         }
-      ]
+      ],
+      "isTauschwohnung": false
     },
     {
       "externalId": "107489472",
-      "title": "Komplett sanierte 2 Zimmerwohnung mit Weitblick, direkt an der U3 Tierpark",
-      "priceCents": 100000,
-      "priceRaw": "1.000 €",
-      "rooms": 1.5,
-      "size": 40,
-      "address": "Zennerstrasse 1, 81379 München, Thalkirchen",
-      "city": "Thalkirchen",
-      "imageUrl": "https://pictures.immobilienscout24.de/listings/b6f227a3-77a1-479f-b775-6130e4ca3858-1242657821.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-      "listingUrl": "https://www.immobilienscout24.de/expose/107489472",
-      "publishedText": "vor 7 Tagen",
-      "isTauschwohnung": false,
       "watchName": "München Balkon ≤1250€ ≥40m²",
-      "coldRent": "1.000 €",
+      "title": "Komplett sanierte 2 Zimmerwohnung mit Weitblick, direkt an der U3 Tierpark",
       "warmRent": "1.160 €",
+      "coldRent": "1.000 €",
+      "warmRentEur": 1160,
+      "coldRentEur": 1000,
+      "rooms": 1.5,
+      "sizeSqm": 40,
+      "postcode": "81379",
+      "district": "Thalkirchen",
       "livingSpaceText": "40 m²",
       "roomsText": "1,5",
       "apartmentType": "Etagenwohnung",
       "pricePerSqm": "25 €/m²",
+      "address": "81379 Thalkirchen, München",
+      "listingUrl": "https://www.immobilienscout24.de/expose/107489472",
+      "publishedText": "vor 7 Tagen",
       "images": [
         "https://pictures.immobilienscout24.de/listings/b6f227a3-77a1-479f-b775-6130e4ca3858-1242657821.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
         "https://pictures.immobilienscout24.de/listings/f844c4ab-a73a-4245-b1d7-d7c3351ae9e6-2140653438.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
@@ -630,6 +518,7 @@
         "https://pictures.immobilienscout24.de/listings/2287336a-27ab-419f-8e39-642b801431ee-2140653441.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
         "https://pictures.immobilienscout24.de/listings/fc4bf3bd-1443-4d38-8632-7c4dcd561d9e-2140653443.jpg/ORIG/resize/1500x1000/format/webp/quality/80"
       ],
+      "imageUrl": "https://pictures.immobilienscout24.de/listings/b6f227a3-77a1-479f-b775-6130e4ca3858-1242657821.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
       "extraDetails": [
         {
           "label": "Nebenkosten",
@@ -655,337 +544,8 @@
           "label": "Zustand",
           "value": "Vollständig renoviert"
         }
-      ]
-    },
-    {
-      "externalId": "173230925",
-      "title": "Helle 2,5-Zimmer-Wohnung mit Balkon und Keller in München – Pöllatstraße",
-      "priceCents": 84800,
-      "priceRaw": "848 €",
-      "rooms": 2.5,
-      "size": 53,
-      "address": "Pöllatstr.  10, 81539 München , Obergiesing",
-      "city": "Obergiesing",
-      "imageUrl": "https://pictures.immobilienscout24.de/listings/2a6c44df-feb6-498d-91d8-75492b55e272-2140405519.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-      "listingUrl": "https://www.immobilienscout24.de/expose/173230925",
-      "publishedText": "vor 7 Tagen",
-      "isTauschwohnung": false,
-      "watchName": "München Balkon ≤1250€ ≥40m²",
-      "coldRent": "848 €",
-      "warmRent": "1.110 €",
-      "livingSpaceText": "53,01 m²",
-      "roomsText": "2,5",
-      "apartmentType": "Etagenwohnung",
-      "pricePerSqm": "16 €/m²",
-      "images": [
-        "https://pictures.immobilienscout24.de/listings/2a6c44df-feb6-498d-91d8-75492b55e272-2140405519.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/9b4e84a5-ad33-4081-a265-f4451a6e773c-2140405520.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/4614db71-ad9c-4fb7-ba3e-bfa999858155-2140405522.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/eda2b969-ad2c-4a8a-a591-62ecb2e12fc1-2140405523.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/509ba930-3d0f-49dd-b2c0-0c0e64f59ca7-2140405527.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/b3d500c9-fc06-4b35-9853-c0698303c72e-2140405531.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/8b1d1e0b-7523-4286-806d-b7cc5bd641a7-2140405528.jpg/ORIG/resize/1500x1000/format/webp/quality/80"
       ],
-      "extraDetails": [
-        {
-          "label": "Nebenkosten",
-          "value": "262 €"
-        },
-        {
-          "label": "Kaution",
-          "value": "2.544,00 €"
-        },
-        {
-          "label": "Etage",
-          "value": "1"
-        },
-        {
-          "label": "Bezugsfrei ab",
-          "value": "16.12.2026"
-        },
-        {
-          "label": "Baujahr",
-          "value": "unbekannt"
-        },
-        {
-          "label": "Zustand",
-          "value": "Gepflegt"
-        }
-      ]
-    },
-    {
-      "externalId": "173229637",
-      "title": "Fully furnished room for 1 person in beautiful renovated WG by Westpark | available from March",
-      "priceCents": 102500,
-      "priceRaw": "1.025 €",
-      "rooms": 4.5,
-      "size": 74,
-      "address": "Am Westpark 9, 81373 München, Sendling-Westpark",
-      "city": "Sendling-Westpark",
-      "imageUrl": "https://pictures.immobilienscout24.de/listings/7eb506f3-b08a-4d57-8ded-39561f9b0d4e-2140388352.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-      "listingUrl": "https://www.immobilienscout24.de/expose/173229637",
-      "publishedText": "vor 7 Tagen",
-      "isTauschwohnung": false,
-      "watchName": "München Balkon ≤1250€ ≥40m²",
-      "coldRent": "1.025 €",
-      "warmRent": "1.175 €",
-      "livingSpaceText": "74 m²",
-      "roomsText": "4,5",
-      "apartmentType": "Sonstige",
-      "pricePerSqm": "13,85 €/m²",
-      "images": [
-        "https://pictures.immobilienscout24.de/listings/7eb506f3-b08a-4d57-8ded-39561f9b0d4e-2140388352.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/369cb84f-9a34-4c16-b64d-18b6d2264115-2140388346.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/73044c12-bc69-4e36-ab42-3061a06a5798-2140388348.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/26e80df6-1be4-4d1d-9331-1a94b4aeab2d-2140388356.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/8ca63638-e61a-4823-a472-f621b71acdc2-2140388340.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/830ff133-f767-4574-b1b1-dfedf08bab58-2140388358.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/32c23198-94ae-40c0-8ad0-05720c70cb47-2140388344.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/79589092-bc15-49f5-bd82-a6f019832de9-2140388351.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/07e1b0a8-4352-4534-aac6-23028c121985-2140388349.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/65d2b3a3-56bf-4e9b-803d-5425b20a3956-2140388341.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/57fa9032-8011-40f0-926a-c430a77e0487-2140388345.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/2e03a549-6db5-4efc-a4a2-c683c97d7dad-2140388347.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/de7db67f-c527-40ba-a242-b3d9369e0023-2140388355.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/7180092c-ebb7-4b62-a0ed-8be1417c3fb5-2140388350.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/7cab984b-47b9-4645-bd96-f003ed598e90-2140388343.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/eb6ec316-8954-48cf-804f-f7b9bd089d1a-2140388357.jpg/ORIG/resize/1500x1000/format/webp/quality/80"
-      ],
-      "extraDetails": [
-        {
-          "label": "Nebenkosten",
-          "value": "150 €"
-        },
-        {
-          "label": "Kaution",
-          "value": "3.075"
-        },
-        {
-          "label": "Etage",
-          "value": "5 von 5"
-        },
-        {
-          "label": "Bezugsfrei ab",
-          "value": "1.3.2027"
-        },
-        {
-          "label": "Baujahr",
-          "value": "unbekannt"
-        }
-      ]
-    },
-    {
-      "externalId": "173049202",
-      "title": "Suche 1 Person für 2- WG",
-      "priceCents": 79000,
-      "priceRaw": "790 €",
-      "rooms": 2,
-      "size": 55,
-      "address": "Murnauer Straße 260, 81379 München, Obersendling",
-      "city": "Obersendling",
-      "imageUrl": "https://pictures.immobilienscout24.de/listings/68cf5122-c174-489b-b414-883b5f1edc98-2136848153.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-      "listingUrl": "https://www.immobilienscout24.de/expose/173049202",
-      "publishedText": "vor 9 Tagen",
-      "isTauschwohnung": false,
-      "watchName": "München Balkon ≤1250€ ≥40m²",
-      "coldRent": "790 €",
-      "warmRent": "840 €",
-      "livingSpaceText": "55 m²",
-      "roomsText": "2",
-      "apartmentType": null,
-      "pricePerSqm": "14,36 €/m²",
-      "images": [
-        "https://pictures.immobilienscout24.de/listings/68cf5122-c174-489b-b414-883b5f1edc98-2136848153.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/19e5ac89-7182-442a-a326-13c5b3aba152-2136848154.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/67590723-11e4-4db3-8418-56bd949accee-2136848152.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/4cabae43-add9-49b3-adf8-9619a428d423-2136848151.jpg/ORIG/resize/1500x1000/format/webp/quality/80"
-      ],
-      "extraDetails": [
-        {
-          "label": "Nebenkosten",
-          "value": "50 €"
-        },
-        {
-          "label": "Kaution",
-          "value": "1000"
-        }
-      ]
-    },
-    {
-      "externalId": "79891701",
-      "title": "2 Zimmerwohnung hell und freundlich in Kleinhadern TG-Stellplatz provisionsfrei ab sofort pr. an pr.",
-      "priceCents": 97500,
-      "priceRaw": "975 €",
-      "rooms": 2,
-      "size": 49,
-      "address": "81375 München, Hadern",
-      "city": "Hadern",
-      "imageUrl": "https://pictures.immobilienscout24.de/listings/92a16c1b-6d4e-46d0-81a3-bd7c8a6da0b8-894543182.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-      "listingUrl": "https://www.immobilienscout24.de/expose/79891701",
-      "publishedText": "vor 9 Tagen",
-      "isTauschwohnung": false,
-      "watchName": "München Balkon ≤1250€ ≥40m²",
-      "coldRent": "975 €",
-      "warmRent": "1.160 €",
-      "livingSpaceText": "49,2 m²",
-      "roomsText": "2",
-      "apartmentType": "Etagenwohnung",
-      "pricePerSqm": "19,82 €/m²",
-      "images": [
-        "https://pictures.immobilienscout24.de/listings/92a16c1b-6d4e-46d0-81a3-bd7c8a6da0b8-894543182.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/293db97b-ae92-479e-87c0-7a9e3f4007ab-894543210.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/2a300872-0689-4ec2-b8d6-8f54daa8f16b-2139246875.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/1f107053-60b9-4471-b3d4-f4ec9eeaeb01-2139246876.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/adea5387-35f2-48c3-a282-202af0efa694-894543240.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/79e9a6d4-2565-4719-8af1-74c6b2b48fdf-894543274.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/27b5d216-fba1-4e2a-afa2-34b37b82aef1-894543309.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/9364fe3b-f613-4738-ac65-884e93edae3f-894544720.jpg/ORIG/resize/1500x1000/format/webp/quality/80"
-      ],
-      "extraDetails": [
-        {
-          "label": "Nebenkosten",
-          "value": "70 €"
-        },
-        {
-          "label": "Kaution",
-          "value": "3165,-- EUR"
-        },
-        {
-          "label": "Etage",
-          "value": "4 von 5"
-        },
-        {
-          "label": "Bezugsfrei ab",
-          "value": "15.12.2026"
-        },
-        {
-          "label": "Baujahr",
-          "value": "1986"
-        },
-        {
-          "label": "Zustand",
-          "value": "Modernisiert"
-        }
-      ]
-    },
-    {
-      "externalId": "147055386",
-      "title": "40m² Wohnung in Schwabing-Freimann, Nähe U6",
-      "priceCents": 82000,
-      "priceRaw": "820 €",
-      "rooms": 1,
-      "size": 40,
-      "address": "80939 München, Freimann",
-      "city": "Freimann",
-      "imageUrl": "https://pictures.immobilienscout24.de/listings/856888de-fba2-4f55-8c93-902fbfec6f12-1666700721.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-      "listingUrl": "https://www.immobilienscout24.de/expose/147055386",
-      "publishedText": "vor 9 Tagen",
-      "isTauschwohnung": false,
-      "watchName": "München Balkon ≤1250€ ≥40m²",
-      "coldRent": "820 €",
-      "warmRent": "1.040 €",
-      "livingSpaceText": "40 m²",
-      "roomsText": "1",
-      "apartmentType": "Erdgeschosswohnung",
-      "pricePerSqm": "20,50 €/m²",
-      "images": [
-        "https://pictures.immobilienscout24.de/listings/856888de-fba2-4f55-8c93-902fbfec6f12-1666700721.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/3cd00599-795f-4bc7-be65-4ce74e60a6bd-1666700724.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/66db9f57-a850-4095-bd31-dc7c0c953148-1666700727.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/be26a4d5-edd4-489b-829e-eb600990fe9b-1666700731.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/83860038-97ed-4466-9d23-0a22544ade7b-1666700733.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/6ee4dd35-845b-4e6f-bffa-1d923b58cd14-1666700737.jpg/ORIG/resize/1500x1000/format/webp/quality/80"
-      ],
-      "extraDetails": [
-        {
-          "label": "Nebenkosten",
-          "value": "220 €"
-        },
-        {
-          "label": "Kaution",
-          "value": "1640"
-        },
-        {
-          "label": "Etage",
-          "value": "1 von 3"
-        },
-        {
-          "label": "Bezugsfrei ab",
-          "value": "1.1.2027"
-        },
-        {
-          "label": "Baujahr",
-          "value": "unbekannt"
-        },
-        {
-          "label": "Zustand",
-          "value": "Gepflegt"
-        }
-      ]
-    },
-    {
-      "externalId": "173165778",
-      "title": "1,5-Zimmer-Wohnung mit Tiefgarage in München-Hadern, Handwerker-Bonus",
-      "priceCents": 86000,
-      "priceRaw": "860 €",
-      "rooms": 1.5,
-      "size": 47,
-      "address": "Guardinistraße 131, 81375 München, Hadern",
-      "city": "Hadern",
-      "imageUrl": "https://pictures.immobilienscout24.de/listings/94989eac-e910-4336-b33f-23bd0e2ba7a3-2140490172.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-      "listingUrl": "https://www.immobilienscout24.de/expose/173165778",
-      "publishedText": "vor 9 Tagen",
-      "isTauschwohnung": false,
-      "watchName": "München Balkon ≤1250€ ≥40m²",
-      "coldRent": "860 €",
-      "warmRent": "keine Angabe",
-      "livingSpaceText": "47 m²",
-      "roomsText": "1,5",
-      "apartmentType": "Etagenwohnung",
-      "pricePerSqm": "18,30 €/m²",
-      "images": [
-        "https://pictures.immobilienscout24.de/listings/94989eac-e910-4336-b33f-23bd0e2ba7a3-2140490172.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/2c48b754-fd9d-40c9-a7cd-93c99c4089b5-2140490177.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/9911b7a2-eb1c-47fd-9e4d-2797c55a8d94-2140490191.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/63a20be3-3637-4470-a35b-02d068150bdb-2140490202.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/72afbcde-65a5-4db9-8749-4ae4a1e9a20d-2140490210.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/1d11f42f-8a2d-4a61-822d-51ea79aef52f-2140490219.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/ad436db7-2f2f-4b25-a0fa-ad2e4d144b64-2140490240.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/62a8aa87-0490-42ee-8e49-621bd2a4217d-2140490247.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/07ebfb59-b57a-46d4-8eac-836aac67f2c7-2140490253.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/be9576ff-f0aa-449c-b802-fa409f90953e-2140490260.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/59342a80-8e7b-4ba4-ab48-5e75e80acf8b-2140490263.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/3dc5d848-ef88-41e9-bf08-38a681a5e034-2140490266.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/8a2b77ee-04fd-4409-ba4e-1be13ff4fed9-2140490272.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/59d92a53-434e-4a1c-b674-7273cabfeb68-2140490280.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
-        "https://pictures.immobilienscout24.de/listings/48260094-b5a0-4c39-a63f-f5a5b0709b91-2140490290.jpg/ORIG/resize/1500x1000/format/webp/quality/80"
-      ],
-      "extraDetails": [
-        {
-          "label": "Nebenkosten",
-          "value": "250 €"
-        },
-        {
-          "label": "Kaution",
-          "value": "2850 EUR"
-        },
-        {
-          "label": "Etage",
-          "value": "1 von 5"
-        },
-        {
-          "label": "Bezugsfrei ab",
-          "value": "sofort"
-        },
-        {
-          "label": "Baujahr",
-          "value": "1975"
-        },
-        {
-          "label": "Zustand",
-          "value": "Gepflegt"
-        }
-      ]
+      "isTauschwohnung": false
     }
   ]
 }
