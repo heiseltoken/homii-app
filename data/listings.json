@@ -1,6 +1,68 @@
 {
-  "updatedAt": "2026-12-09T19:41:57.342Z",
+  "updatedAt": "2026-12-09T20:03:05.172Z",
   "listings": [
+    {
+      "externalId": "172134621",
+      "title": "Ruhige Süd-Oase in Pasing: Helles 1-Zimmer-Appartement mit großem Balkon, Fahrstuhl & TG“",
+      "priceCents": 98000,
+      "priceRaw": "980 €",
+      "rooms": 1,
+      "size": 41,
+      "address": "81241 München, Pasing",
+      "city": "Pasing",
+      "imageUrl": "https://pictures.immobilienscout24.de/listings/1c1b7f2a-7f3f-4480-a1bb-5786598677fd-2119873564.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+      "listingUrl": "https://www.immobilienscout24.de/expose/172134621",
+      "publishedText": "vor 3 Minuten",
+      "isTauschwohnung": false,
+      "watchName": "München Balkon ≤1250€ ≥40m²",
+      "coldRent": "980 €",
+      "warmRent": "1.180 €",
+      "livingSpaceText": "41,03 m²",
+      "roomsText": "1",
+      "apartmentType": "Etagenwohnung",
+      "pricePerSqm": "23,88 €/m²",
+      "images": [
+        "https://pictures.immobilienscout24.de/listings/1c1b7f2a-7f3f-4480-a1bb-5786598677fd-2119873564.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/c495dbe7-c18e-4746-92c1-8a3ea5e6d8f0-2119873572.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/ffa6cac0-eb2f-4b52-ad00-7837be99c2ee-2119873561.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/29646ed2-6aea-4e28-b0ec-35f40c6c300b-2119873563.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/69b01296-9d7d-4b34-a10c-1e63e8489023-2119873560.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/e50adb4f-5f4d-4583-8a5d-c56a84b4f0dc-2119873566.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/4b659de2-bcc3-4578-b00c-a9e0e4389a0c-2119873569.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/23fe4919-1a46-42e7-ad89-8ccfde5db03b-2119873562.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/61db1354-e42a-459d-a532-64539e345ba9-2119873567.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/d4f4eb38-cb93-4e08-a585-820d601c2485-2119873571.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/91cebf9f-5b87-400f-95eb-a1cabf0fa0c9-2119873565.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/1c5ec503-d51a-48b8-963b-f5cffdc0eed5-2119873570.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/50e8e3e8-cac9-4700-b933-5eff8ad64da2-2119873568.jpg/ORIG/resize/1500x1000/format/webp/quality/80"
+      ],
+      "extraDetails": [
+        {
+          "label": "Nebenkosten",
+          "value": "200 €"
+        },
+        {
+          "label": "Kaution",
+          "value": "2500"
+        },
+        {
+          "label": "Etage",
+          "value": "3 von 5"
+        },
+        {
+          "label": "Bezugsfrei ab",
+          "value": "1.12.2026"
+        },
+        {
+          "label": "Baujahr",
+          "value": "1974"
+        },
+        {
+          "label": "Zustand",
+          "value": "Gepflegt"
+        }
+      ]
+    },
     {
       "externalId": "134122313",
       "title": "Charmante, helle Gartenwohnung, Südseite, neu renoviert",
