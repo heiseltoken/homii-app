@@ -1,6 +1,65 @@
 {
-  "updatedAt": "2026-12-09T17:43:02.183Z",
+  "updatedAt": "2026-12-09T19:41:57.342Z",
   "listings": [
+    {
+      "externalId": "134122313",
+      "title": "Charmante, helle Gartenwohnung, Südseite, neu renoviert",
+      "priceCents": 88000,
+      "priceRaw": "880 €",
+      "rooms": 1,
+      "size": 43,
+      "address": "Eduard-Schwartz-Straße 15, 80997 München, Untermenzing",
+      "city": "Untermenzing",
+      "imageUrl": "https://pictures.immobilienscout24.de/listings/e1ffc2f7-52fa-4d60-8e35-3a4c91f1d05e-1586279543.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+      "listingUrl": "https://www.immobilienscout24.de/expose/134122313",
+      "publishedText": "vor 9 Tagen",
+      "isTauschwohnung": false,
+      "watchName": "München Balkon ≤1250€ ≥40m²",
+      "coldRent": "880 €",
+      "warmRent": "970 €",
+      "livingSpaceText": "43 m²",
+      "roomsText": "1",
+      "apartmentType": "Sonstige",
+      "pricePerSqm": "20,47 €/m²",
+      "images": [
+        "https://pictures.immobilienscout24.de/listings/e1ffc2f7-52fa-4d60-8e35-3a4c91f1d05e-1586279543.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/0d388761-27fa-4e8d-9adb-f48ca6ad206e-1586279548.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/b9938983-bb47-4795-ac8d-e0d5581dd300-1534823273.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/4331b79b-9490-4d47-b6bc-f0cd8e3e204b-1534823343.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/54d79f9e-39e5-4c4a-9a26-5c22999a5514-1531011329.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/478738df-7f25-4ffc-8331-c81d8e8fe180-1531011333.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/c32d8b56-8ae5-4e76-b094-2a8948f67df3-1586282525.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/e3f7d1a5-9d28-45c0-a55f-32fc6acb1459-1531011361.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/581e245d-4786-44aa-91fa-54d85803f278-1531011396.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/ab8de402-c7e0-484a-a489-432dd2683e37-1531011423.jpg/ORIG/resize/1500x1000/format/webp/quality/80"
+      ],
+      "extraDetails": [
+        {
+          "label": "Nebenkosten",
+          "value": "90 €"
+        },
+        {
+          "label": "Kaution",
+          "value": "3"
+        },
+        {
+          "label": "Etage",
+          "value": "0 von 3"
+        },
+        {
+          "label": "Bezugsfrei ab",
+          "value": "1.3.2027"
+        },
+        {
+          "label": "Baujahr",
+          "value": "1997"
+        },
+        {
+          "label": "Zustand",
+          "value": "Modernisiert"
+        }
+      ]
+    },
     {
       "externalId": "173368559",
       "title": "München entdecken: 2-Zimmer-Wohnung mit Balkon in Milbertshofen",
