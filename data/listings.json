@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-09T21:15:54.538Z",
+  "updatedAt": "2026-12-10T14:52:01.915Z",
   "listings": [
+    {
+      "externalId": "hv-gvgnet-ca2d33d4f3",
+      "watchName": "GVG Immobilien Service GmbH",
+      "title": "Großzügige 2-Zimmer-Wohnung mit Balkon (1102-24.8)",
+      "warmRent": "1.130 €",
+      "coldRent": "880 €",
+      "warmRentEur": 1130,
+      "coldRentEur": 880,
+      "rooms": 2,
+      "sizeSqm": 47,
+      "postcode": "80335",
+      "district": null,
+      "livingSpaceText": "47 m²",
+      "roomsText": "2",
+      "apartmentType": "Etagenwohnung",
+      "pricePerSqm": "18,72 €/m²",
+      "address": "Bayerstraße 24, 80335 München",
+      "listingUrl": "https://www.gvgnet.de/mietobjekte/grosszuegige-2-zimmer-wohnung-mit-balkon-1102-24-8/",
+      "publishedText": "Neu gefunden",
+      "images": [
+        "https://www.gvgnet.de/wp-content/uploads/2026/11/IMG_0168-1-768x1024.jpg",
+        "https://www.gvgnet.de/wp-content/uploads/2026/02/Frame-108-1.png",
+        "https://www.gvgnet.de/wp-content/uploads/2025/09/4-Zimmer-Wohnung-Neupasing.png",
+        "https://www.gvgnet.de/wp-content/uploads/2025/05/Depositphotos_733638302_L-1.jpg",
+        "https://www.gvgnet.de/wp-content/uploads/2025/05/Depositphotos_46994103_L-1.jpg",
+        "https://www.gvgnet.de/wp-content/uploads/2025/05/kunstschreibtischkonzept-mit-zubehor-1-768x513.jpg",
+        "https://www.gvgnet.de/wp-content/uploads/2025/05/Depositphotos_483876702_L-1-768x512.jpg",
+        "https://www.gvgnet.de/wp-content/uploads/2026/11/CIMG1924.jpg",
+        "https://www.gvgnet.de/wp-content/uploads/2026/11/IMG_0169-scaled.jpg",
+        "https://www.gvgnet.de/wp-content/uploads/2026/11/IMG_0168-scaled.jpg",
+        "https://www.gvgnet.de/wp-content/uploads/2026/11/CIMG1931.jpg",
+        "https://www.gvgnet.de/wp-content/uploads/2026/11/IMG_0159-scaled.jpg",
+        "https://www.gvgnet.de/wp-content/uploads/2026/11/Screenshot-2026-11-26-112301.png",
+        "https://www.gvgnet.de/wp-content/uploads/2026/11/Screenshot-2026-11-26-113124.png",
+        "https://www.gvgnet.de/wp-content/uploads/2026/11/Seite-1.jpg"
+      ],
+      "imageUrl": "https://www.gvgnet.de/wp-content/uploads/2026/11/IMG_0168-1-768x1024.jpg",
+      "extraDetails": [
+        {
+          "label": "Anbieter",
+          "value": "GVG Immobilien Service GmbH"
+        },
+        {
+          "label": "Nebenkosten",
+          "value": "250 €"
+        },
+        {
+          "label": "Etage",
+          "value": "4. Etage"
+        },
+        {
+          "label": "Bezugsfrei ab",
+          "value": "16.01.2027"
+        },
+        {
+          "label": "Balkon/Loggia",
+          "value": "Ja"
+        }
+      ]
+    },
     {
       "externalId": "173418467",
       "watchName": "München Zentrum ≤1250€ ≥40m²",
