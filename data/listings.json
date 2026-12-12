@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-10T14:52:01.915Z",
+  "updatedAt": "2026-12-12T13:01:41.027Z",
   "listings": [
+    {
+      "externalId": "173509936",
+      "watchName": "München Zentrum ≤1250€ ≥40m²",
+      "title": "Befristete Vermietung – 1,5-Zimmer-Wohnung mit Balkon in der Maxvorstadt",
+      "warmRent": "1.250 €",
+      "coldRent": "1.250 €",
+      "warmRentEur": 1250,
+      "coldRentEur": 1250,
+      "rooms": 1.5,
+      "sizeSqm": 40,
+      "postcode": "80335",
+      "district": "Maxvorstadt",
+      "livingSpaceText": "40 m²",
+      "roomsText": "1,5",
+      "apartmentType": "Etagenwohnung",
+      "pricePerSqm": "31,25 €/m²",
+      "address": "Erzgießereistraße 120, 80335 München",
+      "listingUrl": "https://www.immobilienscout24.de/expose/173509936",
+      "publishedText": "vor 5 Minuten",
+      "images": [
+        "https://pictures.immobilienscout24.de/listings/58feb0be-c3fd-4e47-976d-1e1f17c6968d-2145900425.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/9aae1fed-46ef-4e03-8e33-c458611a26aa-2145900430.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/48a75da4-66b7-46ec-9d1f-fdfd20a071ec-2145900426.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/43396671-28f5-4803-bc13-041311fd91f7-2145900429.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/1223e7fc-54c0-47ab-ba92-5c2e4fd5112d-2145900428.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/c215aeb0-aba5-4f29-a52b-a064678f9658-2145900427.jpg/ORIG/resize/1500x1000/format/webp/quality/80"
+      ],
+      "imageUrl": "https://pictures.immobilienscout24.de/listings/58feb0be-c3fd-4e47-976d-1e1f17c6968d-2145900425.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+      "extraDetails": [
+        {
+          "label": "Kaution",
+          "value": "3.300,00"
+        },
+        {
+          "label": "Etage",
+          "value": "2 von 3"
+        },
+        {
+          "label": "Baujahr",
+          "value": "unbekannt"
+        },
+        {
+          "label": "Zustand",
+          "value": "Modernisiert"
+        }
+      ],
+      "isTauschwohnung": false
+    },
     {
       "externalId": "hv-gvgnet-ca2d33d4f3",
       "watchName": "GVG Immobilien Service GmbH",
