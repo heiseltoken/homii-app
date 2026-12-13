@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-12-12T13:01:41.027Z",
+  "updatedAt": "2026-12-13T16:26:13.908Z",
   "listings": [
+    {
+      "externalId": "144517354",
+      "watchName": "München Zentrum ≤1250€ ≥40m²",
+      "title": "Single-Wohnung (2 Zi, Kü,Balkon) in Bestlage am Englischen Garten",
+      "warmRent": "1.225 €",
+      "coldRent": "1.100 €",
+      "warmRentEur": 1225,
+      "coldRentEur": 1100,
+      "rooms": 2,
+      "sizeSqm": 51,
+      "postcode": "80538",
+      "district": "Englischer Garten",
+      "livingSpaceText": "51 m²",
+      "roomsText": "2",
+      "apartmentType": "Etagenwohnung",
+      "pricePerSqm": "21,57 €/m²",
+      "address": "80538 München, Englischer Garten",
+      "listingUrl": "https://www.immobilienscout24.de/expose/144517354",
+      "publishedText": "vor 5 Minuten",
+      "images": [
+        "https://pictures.immobilienscout24.de/listings/5d7f7f5e-1113-4f0d-82ec-603596526db4-1639172720.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/56d40fd3-e615-46c4-8a82-62f1bda95993-1639172717.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/ee496c0b-95c4-4cb7-aa8d-6b785758ed4a-1639172711.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/8e989cf4-f549-4c4b-9e93-2ccbedfdccc2-1639172714.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/7d6374d1-2537-4fc2-8aae-6bbb9747f3e8-1639172722.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/0e2cce70-27df-4829-ae75-92b3e0194d2d-1639172725.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/f6cfccb2-d409-4617-b5c7-fc7d6b45f644-1639172727.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/d522df91-cf3d-4745-bba2-c0ba84cf327c-1639172728.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/8cfd4c73-00ce-4479-ba07-9fbeb81a6488-1639172730.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/eae4b023-09b0-49f9-ab21-5df1de3a9c67-1639172732.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/a8baf6e7-ecf8-44e6-a9d4-d4bebfe5dbff-1639172734.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/b02086e4-6ac0-4b6f-8085-f795312b43a9-1639172735.jpg/ORIG/resize/1500x1000/format/webp/quality/80"
+      ],
+      "imageUrl": "https://pictures.immobilienscout24.de/listings/5d7f7f5e-1113-4f0d-82ec-603596526db4-1639172720.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+      "extraDetails": [
+        {
+          "label": "Nebenkosten",
+          "value": "125 €"
+        },
+        {
+          "label": "Kaution",
+          "value": "3300"
+        },
+        {
+          "label": "Etage",
+          "value": "1 von 5"
+        },
+        {
+          "label": "Baujahr",
+          "value": "1970"
+        }
+      ],
+      "isTauschwohnung": false
+    },
     {
       "externalId": "173509936",
       "watchName": "München Zentrum ≤1250€ ≥40m²",
