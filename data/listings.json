@@ -1,6 +1,43 @@
 {
-  "updatedAt": "2026-12-14T11:08:14.257Z",
+  "updatedAt": "2026-12-14T19:23:57.851Z",
   "listings": [
+    {
+      "externalId": "173564037",
+      "watchName": "München Zentrum ≤1250€ ≥40m²",
+      "title": "(3 Monate) 2,5-Zimmer-Wohnung in Schwabing",
+      "warmRent": "1.200 €",
+      "coldRent": "1.000 €",
+      "warmRentEur": 1200,
+      "coldRentEur": 1000,
+      "rooms": 2.5,
+      "sizeSqm": 65,
+      "postcode": "80796",
+      "district": "Neuschwabing",
+      "livingSpaceText": "65 m²",
+      "roomsText": "2,5",
+      "apartmentType": "Etagenwohnung",
+      "pricePerSqm": "15,38 €/m²",
+      "address": "80796 München, Neuschwabing",
+      "listingUrl": "https://www.immobilienscout24.de/expose/173564037",
+      "publishedText": "vor 8 Minuten",
+      "images": [],
+      "imageUrl": null,
+      "extraDetails": [
+        {
+          "label": "Nebenkosten",
+          "value": "200 €"
+        },
+        {
+          "label": "Kaution",
+          "value": "2000"
+        },
+        {
+          "label": "Baujahr",
+          "value": "unbekannt"
+        }
+      ],
+      "isTauschwohnung": false
+    },
     {
       "externalId": "107583687",
       "watchName": "München Zentrum ≤1250€ ≥40m²",
