@@ -1,6 +1,64 @@
 {
-  "updatedAt": "2026-12-13T16:26:13.908Z",
+  "updatedAt": "2026-12-14T11:08:14.257Z",
   "listings": [
+    {
+      "externalId": "107583687",
+      "watchName": "München Zentrum ≤1250€ ≥40m²",
+      "title": "Maxvorstadt / attraktive 2-Zimmer-Wohnung in begehrter Innenstadtlage!",
+      "warmRent": "1.250 €",
+      "coldRent": "1.105 €",
+      "warmRentEur": 1250,
+      "coldRentEur": 1105,
+      "rooms": 2,
+      "sizeSqm": 51.7,
+      "postcode": "80798",
+      "district": "Maxvorstadt",
+      "livingSpaceText": "51,7 m²",
+      "roomsText": "2",
+      "apartmentType": "Etagenwohnung",
+      "pricePerSqm": "21,37 €/m²",
+      "address": "Schellingstr. 112, 80798 München, Josephsplatz",
+      "listingUrl": "https://www.immobilienscout24.de/expose/107583687",
+      "publishedText": "vor 5 Minuten",
+      "images": [
+        "https://pictures.immobilienscout24.de/listings/1dd5845d-ec5c-4ae8-9d13-da1ae6c55fd9-2145467554.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/448448a5-4db8-48a0-85b3-a1592278841f-2145459213.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/0c7e3bf7-1e49-49b0-8c4e-8c6132711ded-2145459208.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/dd7a9a6a-01ca-4e09-b553-79b8418fff70-2145459199.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/de478eb9-750d-4dbf-b7e0-e67e7e40bc32-2145459202.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/a08d3bb2-9b04-4f1c-8f73-23034cd381c6-2145459183.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/e28487ec-3e05-4e0c-97c9-e470ac9bba51-2145459189.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/c52ba7ed-920e-4241-ba89-012bd4c476a5-2145460518.jpg/ORIG/resize/1500x1000/format/webp/quality/80"
+      ],
+      "imageUrl": "https://pictures.immobilienscout24.de/listings/1dd5845d-ec5c-4ae8-9d13-da1ae6c55fd9-2145467554.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+      "extraDetails": [
+        {
+          "label": "Nebenkosten",
+          "value": "145 €"
+        },
+        {
+          "label": "Kaution",
+          "value": "3 Nettomonatsmieten"
+        },
+        {
+          "label": "Etage",
+          "value": "3"
+        },
+        {
+          "label": "Bezugsfrei ab",
+          "value": "16.01.2027 oder 01.02.2027"
+        },
+        {
+          "label": "Baujahr",
+          "value": "1953"
+        },
+        {
+          "label": "Zustand",
+          "value": "Gepflegt"
+        }
+      ],
+      "isTauschwohnung": false
+    },
     {
       "externalId": "144517354",
       "watchName": "München Zentrum ≤1250€ ≥40m²",
