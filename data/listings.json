@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-12-15T12:59:45.313Z",
+  "updatedAt": "2026-12-15T15:12:05.345Z",
   "listings": [
+    {
+      "externalId": "hv-bauverein-haidhausen-dbcc2eeaeb",
+      "watchName": "Bauverein München Haidhausen eG",
+      "title": "Sieboldstr. 3 / 4. OG li / 2-Zimmer",
+      "warmRent": "771 €",
+      "coldRent": "679 €",
+      "warmRentEur": 770.97,
+      "coldRentEur": 678.94,
+      "rooms": 2,
+      "sizeSqm": 54.5,
+      "postcode": "81669",
+      "district": "Haidhausen",
+      "livingSpaceText": "54,5 m²",
+      "roomsText": "2",
+      "apartmentType": "2-Zimmer-Wohnung",
+      "pricePerSqm": "12,46 €/m²",
+      "address": "81669 München, Haidhausen",
+      "listingUrl": "https://www.bauverein-haidhausen.de/wohnungsangebote/detail/sieboldstr-3-4-og-li-2-zimmer",
+      "publishedText": "Neu gefunden",
+      "images": [
+        "https://www.bauverein-haidhausen.de/fileadmin/_processed_/0/a/csm_004_Banabas_bb3810408f.jpg",
+        "https://www.bauverein-haidhausen.de/fileadmin/_processed_/a/0/csm_010_Barnabas_1963bc6112.jpg",
+        "https://www.bauverein-haidhausen.de/fileadmin/_processed_/3/5/csm_IM5R1781_LR_export_165c7681c2.jpg",
+        "https://www.bauverein-haidhausen.de/fileadmin/_processed_/0/a/csm_004_Banabas_4fb95f1846.jpg",
+        "https://www.bauverein-haidhausen.de/fileadmin/_processed_/a/0/csm_010_Barnabas_11b7c86f5c.jpg",
+        "https://www.bauverein-haidhausen.de/fileadmin/_processed_/3/5/csm_IM5R1781_LR_export_68c80a65fe.jpg"
+      ],
+      "imageUrl": "https://www.bauverein-haidhausen.de/fileadmin/_processed_/0/a/csm_004_Banabas_bb3810408f.jpg",
+      "extraDetails": [
+        {
+          "label": "Anbieter",
+          "value": "Bauverein München Haidhausen eG"
+        },
+        {
+          "label": "Nebenkosten",
+          "value": "92 €"
+        },
+        {
+          "label": "Etage",
+          "value": "4. OG links"
+        },
+        {
+          "label": "Bezugsfrei ab",
+          "value": "01.04.2027"
+        },
+        {
+          "label": "Balkon/Loggia",
+          "value": "Nein"
+        }
+      ]
+    },
     {
       "externalId": "173318380",
       "watchName": "München Zentrum ≤1250€ ≥40m²",
