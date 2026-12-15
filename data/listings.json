@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-12-14T19:23:57.851Z",
+  "updatedAt": "2026-12-15T12:59:45.313Z",
   "listings": [
+    {
+      "externalId": "173318380",
+      "watchName": "München Zentrum ≤1250€ ≥40m²",
+      "title": "2-Zimmer-Wohnung in München-Ramersdorf",
+      "warmRent": "1.250 €",
+      "coldRent": "1.100 €",
+      "warmRentEur": 1250,
+      "coldRentEur": 1100,
+      "rooms": 2,
+      "sizeSqm": 64,
+      "postcode": "81669",
+      "district": "Ramersdorf",
+      "livingSpaceText": "64 m²",
+      "roomsText": "2",
+      "apartmentType": "Dachgeschoss",
+      "pricePerSqm": "17,19 €/m²",
+      "address": "81669 München, Ramersdorf",
+      "listingUrl": "https://www.immobilienscout24.de/expose/173318380",
+      "publishedText": "vor 9 Minuten",
+      "images": [
+        "https://pictures.immobilienscout24.de/listings/5fa81384-3029-4dd4-91cf-d1047dedae2e-4000223199.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/e3088119-771c-4ed7-9852-8022e70026cb-4000222871.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/43ea7c2f-17af-454e-82d8-a6534cc62a8e-4000223463.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/0ba884ac-11a2-4ded-834a-1a348475fd46-4000222812.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/adf1c06e-8889-4245-922a-16b5be8022f8-4000223292.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/1a30adb0-81c0-4d0b-a0da-25332f43d144-4000222971.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/0b23e4ea-f8bf-4246-9daa-7c830af642cc-4000223522.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/473647ba-f557-4439-851b-8eed072ab47d-4000223504.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/b903fe61-7b31-4632-bfde-d74ba91317cb-4000223540.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+        "https://pictures.immobilienscout24.de/listings/90a11b37-06fa-4d09-a1c8-3a10468e0377-4000223256.jpg/ORIG/resize/1500x1000/format/webp/quality/80"
+      ],
+      "imageUrl": "https://pictures.immobilienscout24.de/listings/5fa81384-3029-4dd4-91cf-d1047dedae2e-4000223199.jpg/ORIG/resize/1500x1000/format/webp/quality/80",
+      "extraDetails": [
+        {
+          "label": "Nebenkosten",
+          "value": "150 €"
+        },
+        {
+          "label": "Kaution",
+          "value": "2500"
+        },
+        {
+          "label": "Etage",
+          "value": "2 von 2"
+        },
+        {
+          "label": "Bezugsfrei ab",
+          "value": "1.1.2027"
+        }
+      ],
+      "isTauschwohnung": false
+    },
     {
       "externalId": "173564037",
       "watchName": "München Zentrum ≤1250€ ≥40m²",
