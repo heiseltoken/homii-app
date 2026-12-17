@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-15T15:12:05.345Z",
+  "updatedAt": "2026-12-17T09:33:50.669Z",
   "listings": [
+    {
+      "externalId": "hv-heimbau-bayern-986080a4d6",
+      "watchName": "Heimbau Bayern",
+      "title": "2 Zi.-Wohnung mit Wohnküche und Balkon",
+      "warmRent": "987 €",
+      "coldRent": "830 €",
+      "warmRentEur": 987,
+      "coldRentEur": 830,
+      "rooms": 2,
+      "sizeSqm": 53.5,
+      "postcode": "81541",
+      "district": "Obergiesing",
+      "livingSpaceText": "53,5 m²",
+      "roomsText": "2",
+      "apartmentType": "Etagenwohnung",
+      "pricePerSqm": "15,51 €/m²",
+      "address": "81541 München, Obergiesing",
+      "listingUrl": "https://portal.immobilienscout24.de/expose/20291523/400136810/1/1",
+      "publishedText": "Neu gefunden",
+      "images": [],
+      "imageUrl": null,
+      "extraDetails": [
+        {
+          "label": "Anbieter",
+          "value": "Heimbau Bayern"
+        },
+        {
+          "label": "Nebenkosten",
+          "value": "77 €"
+        },
+        {
+          "label": "Etage",
+          "value": "2. Etage"
+        },
+        {
+          "label": "Bezugsfrei ab",
+          "value": "01.02.2027"
+        },
+        {
+          "label": "Balkon/Loggia",
+          "value": "Ja"
+        }
+      ]
+    },
     {
       "externalId": "hv-bauverein-haidhausen-dbcc2eeaeb",
       "watchName": "Bauverein München Haidhausen eG",
